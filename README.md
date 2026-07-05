@@ -105,6 +105,29 @@ Notice for mod compatibility testing: Due to the nature of some mods, they canno
 
 # Changelog:
 
+## 2.2
+Bilebirda _cooks_ with these textures!
+
+- Updated Beckon Tofu texture
+- New items:
+  - Assimilated Pumpkin Slice (FDL-exclusive)
+  - Assimilated Pumpkin Stew (FDL-exclusive)
+  - Beckon Stew (FDL-exclusive)
+  - Buglin Stew (FDL-exclusive)
+  - Broiled Hijacked Growth (FDL-exclusive)
+  - Grilled Hijacked Growth
+  - Fried Fishlin
+  - Rupter Gland
+- FDL module now has recipes for base-Meshi items:
+  - Rupter Ramen
+  - Rotdog
+  - Ground Tendons
+  - Summoner Jelly
+  - Beckon Tofu
+- FDL module now uses Beckon Tofu as an alternative to Vilebeef in recipes
+  - These recipes also grant additional EXP to the chef
+  - Good once assimilateds and ferals become rarer
+
 ## 2.1
 - Added ru_ru_lang (MrKoteo)
 - Buffed Membrane Bread and Devourer Sushi

@@ -4,6 +4,7 @@ package com.vetpetmon.srpmeshi;
 import com.vetpetmon.srpmeshi.client.IHasModel;
 import com.vetpetmon.srpmeshi.core.SRPMItems;
 import com.vetpetmon.srpmeshi.core.config.SRPMeshiConfig;
+import com.vetpetmon.srpmeshi.core.fdl.ModuleFDL;
 import com.vetpetmon.srpmeshi.core.tfc.ModuleTFC;
 import net.minecraft.item.Item;
 import net.minecraft.util.ResourceLocation;
@@ -35,7 +36,7 @@ public class Core {
     public static Logger logger = LogManager.getLogger(MOD_ID);
 
     @SidedProxy(serverSide = PROXY_COMMON, clientSide = PROXY_CLIENT)
-    public static com.vetpetmon.srpmeshi.CommonProxy proxy;
+    public static CommonProxy proxy;
     @Mod.EventHandler
     public void PreInit(FMLPreInitializationEvent event) {
 
@@ -72,11 +73,17 @@ public class Core {
     @SubscribeEvent
     public static void modelRegister(ModelRegistryEvent event) {
         for (Item item : SRPMItems.ALL_ITEMS) if (item instanceof IHasModel)  ((IHasModel) item).registerModels();
+        if (Loader.isModLoaded("farmersdelight") && SRPMeshiConfig.fdlModule) {
+            for (Item item : ModuleFDL.ITEMS) Core.proxy.modelReg(item, 0, "inventory");
+        }
     }
     @SubscribeEvent
     @SideOnly(Side.CLIENT)
     public void registerModels(ModelRegistryEvent event) {
         for (Item item : SRPMItems.ALL_ITEMS) if (item instanceof IHasModel)  ((IHasModel) item).registerModels();
+        if (Loader.isModLoaded("farmersdelight") && SRPMeshiConfig.fdlModule) {
+            for (Item item : ModuleFDL.ITEMS) Core.proxy.modelReg(item, 0, "inventory");
+        }
     }
 
     @SubscribeEvent
@@ -92,7 +99,8 @@ public class Core {
 
         if (Loader.isModLoaded("farmersdelight") && SRPMeshiConfig.fdlModule) {
             logger.info("We will now attempt to support Farmer's Delight Legacy.");
-            com.vetpetmon.srpmeshi.core.fdl.ModuleFDL.registerRuntimeRecipes();
+            ModuleFDL.registerRuntimeRecipes();
+            event.getRegistry().registerAll(ModuleFDL.ITEMS.toArray(new Item[0]));
         }
     }
 
