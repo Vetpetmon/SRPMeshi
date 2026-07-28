@@ -106,6 +106,9 @@ public class ModuleFDL {
         registerKnifeCutting("fdl_rupter_gland", new ItemStack(SRPMItems.raw_buglin), new ItemStack(SRPMItems.rupter_gland), 2, 0.5f);
         registerKnifeCutting("fdl_ground_vilebeef", new ItemStack(SRPMItems.vilebeefr), new ItemStack(SRPMItems.raw_ground_tendons), 2, 1);
         registerKnifeCutting("fdl_biomass_to_slimeball", new ItemStack(SRPMItems.biomass), new ItemStack(Items.SLIME_BALL), 1, 1);
+        registerKnifeCutting("fdl_biomass_block_to_biomass", new ItemStack(SRPBlocks.BiomassBlock), new ItemStack(SRPMItems.biomass), 4, 1);
+        registerKnifeCutting("fdl_venkrol_drop_to_biomass", new ItemStack(SRPItems.venkrol_drop), new ItemStack(SRPMItems.biomass), 2, 0.5f);
+        registerKnifeCutting("fdl_dod_drop_to_biomass", new ItemStack(SRPItems.dod_drop), new ItemStack(SRPMItems.biomass), 2, 0.5f);
     }
 
     private static void cookingPot() {

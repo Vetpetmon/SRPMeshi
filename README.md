@@ -120,8 +120,11 @@ FDL module:
 - Buffed Assimilated Squid hunting drop rates
 - Buffed Primitive Devourer hunting drop rates
 - Added Biomass from Biomass... What?
+  - Not edible by itself.
   - Biomass can be used in an alternative recipe for Summoner Jelly, in place of slimeballs.
   - It can be cut for 1 slimeball at a cutting board
+  - Can also be obtained by cutting the Biomass Block itself for 4 Biomass
+  - Chance to obtain from cutting Beckon/Dispatcher loot
 - Bulk-cooking for Summoner Jelly
 
 Backend: 
