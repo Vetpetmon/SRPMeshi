@@ -120,7 +120,7 @@ dependencies {
             transitive = false
         }
     }
-    implementation ("maven.modrinth:scapeandrunparasites:1.10.6")
+    implementation ("maven.modrinth:scapeandrunparasites:1.10.7")
     implementation("curse.maven:farmers-delight-legacy-1517486:8165376")
 //    implementation files('lib/SRParasites-1.12.2v1.10.0.jar')
     compileOnly("curse.maven:terrafirmacraft-302973:3645502")

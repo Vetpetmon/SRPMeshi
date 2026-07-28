@@ -28,14 +28,14 @@ item.devourercala.name=Devourer Calamari
 item.devourercala_cooked.name=Cooked Devourer Calamari
 item.devourersushi.name=Devourer Sushi
 item.beckon_tofu.name=Beckon Tofu
-item.grilled_hijacked_growth.name=Grilled Hijacked Growth
+item.cooked_hijacked_growth.name=Grilled Hijacked Growth
 # FDL exclusive
 item.assimilated_pumpkin_slice.name=Assimilated Pumpkin Slice
 item.beckon_stew.name=Beckon Stew
 item.buglin_stew.name=Buglin Stew
 item.rupter_ragout.name=Rupter Ragout
 item.assimilated_pumpkin_stew.name=Assimilated Pumpkin Stew
-item.cooked_hijacked_growth.name=Broiled Hijacked Growth
+item.grilled_hijacked_growth.name=Broiled Hijacked Parts
 
 # Not yet implemented
 item.beckon_tofu_cooked.name=Cooked Beckon Tofu

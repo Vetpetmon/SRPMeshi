@@ -2,15 +2,14 @@ package com.vetpetmon.srpmeshi.core.fdl;
 
 
 import com.dhanantry.scapeandrunparasites.SRPMain;
-import com.dhanantry.scapeandrunparasites.entity.monster.adapted.EntityLumAdapted;
-import com.dhanantry.scapeandrunparasites.entity.monster.feral.EntityFerCow;
-import com.dhanantry.scapeandrunparasites.entity.monster.inborn.EntityLodo;
-import com.dhanantry.scapeandrunparasites.entity.monster.inborn.EntityMudo;
-import com.dhanantry.scapeandrunparasites.entity.monster.inborn.EntityNuuh;
-import com.dhanantry.scapeandrunparasites.entity.monster.infected.EntityInfCow;
-import com.dhanantry.scapeandrunparasites.entity.monster.infected.EntityInfSquid;
-import com.dhanantry.scapeandrunparasites.entity.monster.infected.special.EntitySpeCow;
-import com.dhanantry.scapeandrunparasites.entity.monster.primitive.EntityLum;
+import com.dhanantry.scapeandrunparasites.entity.monster.adapted.*;
+import com.dhanantry.scapeandrunparasites.entity.monster.deterrent.EntityDodT;
+import com.dhanantry.scapeandrunparasites.entity.monster.deterrent.nexus.*;
+import com.dhanantry.scapeandrunparasites.entity.monster.feral.*;
+import com.dhanantry.scapeandrunparasites.entity.monster.inborn.*;
+import com.dhanantry.scapeandrunparasites.entity.monster.infected.*;
+import com.dhanantry.scapeandrunparasites.entity.monster.infected.special.*;
+import com.dhanantry.scapeandrunparasites.entity.monster.primitive.*;
 import com.dhanantry.scapeandrunparasites.init.SRPBlocks;
 import com.dhanantry.scapeandrunparasites.init.SRPItems;
 import com.dhanantry.scapeandrunparasites.init.SRPPotions;
@@ -68,8 +67,8 @@ public class ModuleFDL {
             food(8, 0.45f).maxStackSize(16).effect(SRPPotions.COTH_E.getRegistryName(), 1200, 0, 0.05f).effect(MobEffects.REGENERATION.getRegistryName(), 900, 0, 1.0f)),
         ASSIMILATED_PUMPKIN_SLICE = registerFood("assimilated_pumpkin_slice",
             food(1, 0.0f).maxStackSize(64).effect(SRPPotions.COTH_E.getRegistryName(), 1200, 0, 0.5f)),
-        COOKED_HIJACKED_GROWTH = registerFood("cooked_hijacked_growth",
-            food(6, 0.3f).maxStackSize(64).effect(MobEffects.STRENGTH.getRegistryName(), 300, 1, 1.0f))
+        COOKED_HIJACKED_GROWTH = registerFood("grilled_hijacked_growth",
+            food(6, 0.3f).maxStackSize(64).effect(MobEffects.STRENGTH.getRegistryName(), 400, 1, 1.0f))
     ;
 
     private static FoodItemApi.FoodItemSettings.Builder food(int nutrition, float saturation) {
@@ -116,23 +115,26 @@ public class ModuleFDL {
         registerCooking("fdl_rupter_ragout_tofu", new String[]{"srparasites:lurecomponent1", "srpmeshi:raw_buglin", "srpmeshi:beckon_tofu"}, new ItemStack(RUPTER_RAGOUT), new ItemStack(Items.BOWL), 400, 1.5f);
         registerCooking("fdl_rupter_ragout", new String[]{"srparasites:lurecomponent1", "srpmeshi:raw_buglin", "srpmeshi:vilebeefr"}, new ItemStack(RUPTER_RAGOUT), new ItemStack(Items.BOWL), 400, 0.85f);
         registerCooking("fdl_assimilated_pumpkin_stew", new String[]{"srparasites:beckon_drop", "srpmeshi:assimilated_pumpkin_slice", "srpmeshi:assimilated_pumpkin_slice", "srpmeshi:vilebeefr"}, new ItemStack(ASSIMILATED_PUMPKIN_STEW), new ItemStack(Items.BOWL), 400, 0.85f);
-        registerCooking("fdl_cooked_hijacked_growth", new String[]{"srparasites:hijacked_drop"}, new ItemStack(COOKED_HIJACKED_GROWTH), 200, 0.5f);
+        registerCooking("fdl_cooked_hijacked_growth", new String[]{"srparasites:hijacked_drop"}, new ItemStack(COOKED_HIJACKED_GROWTH), new ItemStack(Items.BOWL), 200, 0.5f);
         // Base-Meshi recipes w/ FDL integration
         registerCooking("fdl_rupter_ramen", new String[]{"srparasites:lurecomponent1", "srpmeshi:rupter_gland", "minecraft:wheat"}, new ItemStack(SRPMItems.rupter_ramen), new ItemStack(Items.BOWL), 200, 0.85f);
         registerCooking("fdl_summoner_jelly", new String[]{"srparasites:ada_summoner_drop", "minecraft:slime_ball"}, new ItemStack(SRPMItems.summoner_jelly, 2), 400, 0.85f);
         registerCooking("fdl_rotdog", new String[]{"srpmeshi:vilebeefc", "minecraft:bread"}, new ItemStack(SRPMItems.rotdog), 400, 0.85f);
         registerCooking("fdl_rotdog_membred", new String[]{"srpmeshi:vilebeefc", "srpmeshi:membread"}, new ItemStack(SRPMItems.rotdog), 200, 1.5f);
         registerCooking("fdl_easier_beckon_tofu", new String[]{"srparasites:beckon_drop", "minecraft:water_bottle"}, new ItemStack(SRPMItems.beckon_tofu, 2), 100, 0.25f);
-        registerCooking("fdl_grilled_hijackled_growth", new String[]{"srparasites:hijacked_drop"}, new ItemStack(SRPMItems.grilled_hijacked_growth, 1), new ItemStack(Items.BOWL), 100, 0.25f);
+        registerCooking("fdl_grilled_hijackled_growth", new String[]{"srparasites:hijacked_drop"}, new ItemStack(SRPMItems.cooked_hijacked_growth, 1), new ItemStack(Items.BOWL), 100, 0.25f);
     }
 
     private static void huntingDrops() {
         HuntingDropRecipeApi.registerRecipe(recipeKey("buglin_hunting"), target -> target.getClass() == EntityLodo.class,
-                new ItemStack(SRPMItems.raw_buglin), false, 0.75f, 0.25f, false, entityId(SRPReference.MOD_ID, "buglin"));
+                new ItemStack(SRPMItems.raw_buglin), true, 0.75f, 0.25f, false, entityId(SRPReference.MOD_ID, "buglin"));
+        HuntingDropRecipeApi.registerRecipe(recipeKey("buglin_hunting_cooked"), target -> target.getClass() == EntityLodo.class,
+                new ItemStack(SRPMItems.roasted_buglin), true, 0.75f, 0.25f, true, entityId(SRPReference.MOD_ID, "buglin"));
         HuntingDropRecipeApi.registerRecipe(recipeKey("rupter_hunting"), target -> target.getClass() == EntityMudo.class,
-                new ItemStack(SRPMItems.rupter_gland), false, 0.5f, 0.1f, false, entityId(SRPReference.MOD_ID, "rupter"));
+                new ItemStack(SRPMItems.rupter_gland), true, 0.5f, 0.1f, false, entityId(SRPReference.MOD_ID, "rupter"));
         HuntingDropRecipeApi.registerRecipe(recipeKey("mangler_hunting"), target -> target.getClass() == EntityNuuh.class,
                 new ItemStack(SRPMItems.rupter_gland), false, 0.75f, 0.3f, false, entityId(SRPReference.MOD_ID, "mangler"));
+
         HuntingDropRecipeApi.registerRecipe(recipeKey("assim_cow_hunting"), target -> target.getClass() == EntityInfCow.class,
                 new ItemStack(SRPMItems.vilebeefr), false, 0.45f, 0.25f, false, entityId(SRPReference.MOD_ID, "sim_cow"));
         HuntingDropRecipeApi.registerRecipe(recipeKey("mar_cow_hunting"), target -> target.getClass() == EntitySpeCow.class,
@@ -141,10 +143,31 @@ public class ModuleFDL {
                 new ItemStack(SRPMItems.vilebeefr), false, 0.45f, 0.25f, false, entityId(SRPReference.MOD_ID, "fer_cow"));
         HuntingDropRecipeApi.registerRecipe(recipeKey("assim_squid_hunting"), target -> target.getClass() == EntityInfSquid.class,
                 new ItemStack(SRPMItems.devourercala), false, 0.15f, 0.1f, false, entityId(SRPReference.MOD_ID, "sim_squid"));
+
         HuntingDropRecipeApi.registerRecipe(recipeKey("prim_devourer_hunting"), target -> target.getClass() == EntityLum.class,
                 new ItemStack(SRPMItems.devourercala), false, 0.45f, 0.15f, false, entityId(SRPReference.MOD_ID, "pri_devourer"));
         HuntingDropRecipeApi.registerRecipe(recipeKey("ada_devourer_hunting"), target -> target.getClass() == EntityLumAdapted.class,
                 new ItemStack(SRPMItems.devourercala), false, 0.75f, 0.25f, false, entityId(SRPReference.MOD_ID, "ada_devourer"));
+
+        HuntingDropRecipeApi.registerRecipe(recipeKey("dispatcher_tendril_hunting"), target -> target.getClass() == EntityDodT.class,
+                new ItemStack(SRPItems.dod_drop, 1), true, 0.5f, 0.25f, false, entityId(SRPReference.MOD_ID, "dispatcherten"));
+        HuntingDropRecipeApi.registerRecipe(recipeKey("dispatcher_i_hunting"), target -> target.getClass() == EntityDod.class,
+                new ItemStack(SRPItems.dod_drop, 2), true, 0.5f, 0.25f, false, entityId(SRPReference.MOD_ID, "dispatcher_si"));
+        HuntingDropRecipeApi.registerRecipe(recipeKey("dispatcher_ii_hunting"), target -> target.getClass() == EntityDodSII.class,
+                new ItemStack(SRPItems.dod_drop, 4), false, 0.5f, 0.25f, false, entityId(SRPReference.MOD_ID, "dispatcher_sii"));
+        HuntingDropRecipeApi.registerRecipe(recipeKey("dispatcher_iii_hunting"), target -> target.getClass() == EntityDodSIII.class,
+                new ItemStack(SRPItems.dod_drop, 6), false, 0.5f, 0.25f, false, entityId(SRPReference.MOD_ID, "dispatcher_siii"));
+        HuntingDropRecipeApi.registerRecipe(recipeKey("dispatcher_iv_hunting"), target -> target.getClass() == EntityDodSIV.class,
+                new ItemStack(SRPItems.dod_drop, 8), false, 0.5f, 0.25f, false, entityId(SRPReference.MOD_ID, "dispatcher_siv"));
+
+        HuntingDropRecipeApi.registerRecipe(recipeKey("beckon_i_hunting"), target -> target.getClass() == EntityVenkrol.class,
+                new ItemStack(SRPItems.venkrol_drop, 2), true, 0.5f, 0.25f, false, entityId(SRPReference.MOD_ID, "beckon_si"));
+        HuntingDropRecipeApi.registerRecipe(recipeKey("beckon_ii_hunting"), target -> target.getClass() == EntityVenkrolSII.class,
+                new ItemStack(SRPItems.venkrol_drop, 4), false, 0.5f, 0.25f, false, entityId(SRPReference.MOD_ID, "beckon_sii"));
+        HuntingDropRecipeApi.registerRecipe(recipeKey("beckon_iii_hunting"), target -> target.getClass() == EntityVenkrolSIII.class,
+                new ItemStack(SRPItems.venkrol_drop, 6), false, 0.5f, 0.25f, false, entityId(SRPReference.MOD_ID, "beckon_siii"));
+        HuntingDropRecipeApi.registerRecipe(recipeKey("beckon_iv_hunting"), target -> target.getClass() == EntityVenkrolSIV.class,
+                new ItemStack(SRPItems.venkrol_drop, 8), false, 0.5f, 0.25f, false, entityId(SRPReference.MOD_ID, "beckon_siv"));
     }
 
     private static void registerCooking(String name, String[] ingredients, ItemStack result, ItemStack container, int cookingTime, float experience) {

@@ -105,6 +105,20 @@ Notice for mod compatibility testing: Due to the nature of some mods, they canno
 
 # Changelog:
 
+## 2.3 - Thank you for 100K downloads!
+At Bilebirda's request...
+- "Grilled Hijacked Growth" → "Broiled Hijacked Parts"
+- Broiled Hijacked Parts moved from main module to FDL module
+- Grilled Hijacked Growth moved from FDL module to main module
+
+FDL module:
+- Added hunting drop rewards for:
+  - Dispatchers
+  - Beckons
+  - Dispatcher Tendrils
+
+Backend: Now compiled against S&R:P 1.10.7
+
 ## 2.2
 Bilebirda _cooks_ with these textures!
 

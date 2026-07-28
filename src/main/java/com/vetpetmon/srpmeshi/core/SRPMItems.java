@@ -32,7 +32,7 @@ public class SRPMItems {
         glazed_fangs                = new ItemSRPFood("glazed_fangs",6,0.5f,false).setPotionEffectSpecial(new PotionEffect(MobEffects.STRENGTH, getDuration(900), 1), 1.0F,true),
 
         fried_fishlin               = new ItemSRPFood("fried_fishlin",4,0.2f,true).setPotionEffectSpecial(new PotionEffect(MobEffects.STRENGTH, getDuration(400), 0), 1.0F,true),
-        grilled_hijacked_growth     = new ItemSRPFood("grilled_hijacked_growth",6,0.4f,true).setPotionEffectSpecial(new PotionEffect(MobEffects.STRENGTH, getDuration(300), 1), 1.0F,true),
+        cooked_hijacked_growth     = new ItemSRPFood("cooked_hijacked_growth",6,0.4f,true).setPotionEffectSpecial(new PotionEffect(MobEffects.STRENGTH, getDuration(600), 1), 1.0F,true),
         raw_ground_tendons          = new ItemSRPFood("raw_ground_tendons",2,0.1f,true).setPotionEffectSpecial(new PotionEffect(MobEffects.POISON, getDuration(80), 1), 1.0F,false),
         cooked_ground_tendons       = new ItemSRPFood("cooked_ground_tendons",4,0.2f,true),
         membread                    = new ItemSRPFood("membread",2,0.15f,false).setPotionEffectSpecial(new PotionEffect(SRPPotions.COTH_E, getDuration(300), 0), 1.0F,false),
