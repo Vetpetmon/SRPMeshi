@@ -116,8 +116,17 @@ FDL module:
   - Dispatchers
   - Beckons
   - Dispatcher Tendrils
+  - Biomass (From any source, including Beckons and Summoners)
+- Buffed Assimilated Squid hunting drop rates
+- Buffed Primitive Devourer hunting drop rates
+- Added Biomass from Biomass... What?
+  - Biomass can be used in an alternative recipe for Summoner Jelly, in place of slimeballs.
+  - It can be cut for 1 slimeball at a cutting board
+- Bulk-cooking for Summoner Jelly
 
-Backend: Now compiled against S&R:P 1.10.7
+Backend: 
+- Now compiled against S&R:P 1.10.7
+- Now compiled against FDL 1.1.3-fix1
 
 ## 2.2
 Bilebirda _cooks_ with these textures!
