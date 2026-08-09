@@ -1,7 +1,10 @@
 item.roasted_buglin.name=烤虫灵
+item.raw_buglin.name=生虫灵
 item.roasted_fangs.name=烤利齿肋排
 item.raw_fangs.name=生利齿肋排
+item.fried_fishlin.name=炸鱼灵
 item.rupter_ramen.name=裂兽拉面
+item.rupter_gland.name=裂兽腺体
 item.eyebush_stick.name=眼球串
 item.beckon_stick.name=召唤柱肉串
 item.raw_scallops.name=生长臂兽扇贝
@@ -24,3 +27,17 @@ item.vilebeefc.name=熟肮脏肉扒
 item.devourercala.name=吞噬兽须
 item.devourercala_cooked.name=烤吞噬兽须
 item.devourersushi.name=吞噬兽寿司
+item.beckon_tofu.name=召唤柱豆腐
+item.cooked_hijacked_growth.name=香烤劫持种增生物
+
+item.biomass_reagent.name=生物质
+# FDL exclusive
+item.assimilated_pumpkin_slice.name=被同化的南瓜片
+item.beckon_stew.name=召唤柱炖
+item.buglin_stew.name=虫灵炖
+item.rupter_ragout.name=裂兽杂烩
+item.assimilated_pumpkin_stew.name=被同化的南瓜炖
+item.cooked_hijacked_growth.name=炙烤劫持种增生物
+
+# Not yet implemented
+item.beckon_tofu_cooked.name=熟召唤柱豆腐
