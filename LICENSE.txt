@@ -11,3 +11,4 @@ The JSON is free to reference, copy, and transform.
 
 CONTRIBUTORS:
 MrKoteo - Russian localization
+PLuMa nocTis - CN localizations
