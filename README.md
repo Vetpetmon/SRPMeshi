@@ -105,6 +105,9 @@ Notice for mod compatibility testing: Due to the nature of some mods, they canno
 
 # Changelog:
 
+## 2.3.1 
+- Updated zh_cn.lang (PLuMa nocTis)
+
 ## 2.3 - Thank you for 100K downloads!
 At Bilebirda's request...
 - "Grilled Hijacked Growth" → "Broiled Hijacked Parts"
