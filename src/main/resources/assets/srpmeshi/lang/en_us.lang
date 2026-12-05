@@ -2,7 +2,6 @@ item.roasted_buglin.name=Roasted Buglin
 item.raw_buglin.name=Raw Buglin
 item.roasted_fangs.name=Roasted Fanged Ribs
 item.raw_fangs.name=Raw Fanged Ribs
-item.fried_fishlin.name=Fried Fishlin
 item.rupter_ramen.name=Rupter Ramen
 item.rupter_gland.name=Rupter Gland
 item.eyebush_stick.name=Eye on a Stick
@@ -28,7 +27,6 @@ item.devourercala.name=Devourer Calamari
 item.devourercala_cooked.name=Cooked Devourer Calamari
 item.devourersushi.name=Devourer Sushi
 item.beckon_tofu.name=Beckon Tofu
-item.cooked_hijacked_growth.name=Grilled Hijacked Growth
 
 item.biomass_reagent.name=Biomass
 # FDL exclusive
@@ -37,7 +35,8 @@ item.beckon_stew.name=Beckon Stew
 item.buglin_stew.name=Buglin Stew
 item.rupter_ragout.name=Rupter Ragout
 item.assimilated_pumpkin_stew.name=Assimilated Pumpkin Stew
-item.grilled_hijacked_growth.name=Broiled Hijacked Parts
 
 # Not yet implemented
 item.beckon_tofu_cooked.name=Cooked Beckon Tofu
+
+tooltip.srpmeshi.missing_addon=This version of SRP doesn't have ingredients for this recipe. Install %s as an alternative.
