@@ -49,7 +49,6 @@ public class ModuleFDL {
         if (SRPMeshiConfig.fdlModule) {
             AddonRequirements.register(ASSIMILATED_PUMPKIN_SLICE, "srpextra");
             AddonRequirements.register(ASSIMILATED_PUMPKIN_STEW, "srpextra");
-            AddonRequirements.register(SRPMItems.devourercala, "srpdeepseadanger");
             cookingPot();
             huntingDrops();
             cuttingBoard();
