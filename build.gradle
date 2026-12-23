@@ -16,8 +16,10 @@ archivesBaseName = project.archives_base_name
 java {
     toolchain {
         languageVersion.set(JavaLanguageVersion.of(8))
-        // Azul covers the most platforms for Java 8 toolchains, crucially including MacOS arm64
-        vendor.set(org.gradle.jvm.toolchain.JvmVendorSpec.AZUL)
+        // throwed error Failed to calculate the value of task ':compileJava' property 'javaCompiler'.
+        //Requesting vendor list failed: error code: 1010
+        // and IntelliJ idea Sync crashed and compiling failed so i commented this out
+        //        vendor.set(org.gradle.jvm.toolchain.JvmVendorSpec.AZUL)
     }
     // Generate sources and javadocs jars when building and publishing
     withSourcesJar()
@@ -120,9 +122,10 @@ dependencies {
             transitive = false
         }
     }
-    implementation ("maven.modrinth:scapeandrunparasites:1.10.7")
-    implementation("curse.maven:farmers-delight-legacy-1517486:8513330")
-//    implementation files('lib/SRParasites-1.12.2v1.10.0.jar')
+    implementation modUtils.deobfuscate(files('libs/SRParasites-1.12.2v1.9.21.jar'))
+    implementation modUtils.deobfuscate(files('libs/FarmersDelightLegacy-1.1.8.jar'))
+    if (file('libs/SRPExtra-1.9.8.jar').exists()) implementation modUtils.deobfuscate(files('libs/SRPExtra-1.9.8.jar'))
+    if (file('libs/SRPDeepSeaDanger-1.9.2.4.jar').exists()) implementation modUtils.deobfuscate(files('libs/SRPDeepSeaDanger-1.9.2.4.jar'))
     compileOnly("curse.maven:terrafirmacraft-302973:3645502")
 
 }

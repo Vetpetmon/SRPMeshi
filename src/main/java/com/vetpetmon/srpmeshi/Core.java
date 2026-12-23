@@ -29,7 +29,7 @@ public class Core {
             MOD_ID = "srpmeshi",
             MOD_NAME = "SRP Meshi",
             VERSION = "2.3.1",
-            DEPENDENCIES = "required-after:forge@[14.21.1.2387,);required-after:srparasites@[1.9.20,);after:tfc;after:farmersdelight",
+            DEPENDENCIES = "required-after:forge@[14.21.1.2387,);required-after:srparasites@[1.9.20,);after:tfc;after:farmersdelight;after:srpdeepseadanger;after:srpextra",
             PROXY_COMMON = "com.vetpetmon.srpmeshi.CommonProxy",
             PROXY_CLIENT = "com.vetpetmon.srpmeshi.ClientProxy";
 
@@ -54,7 +54,10 @@ public class Core {
 
     @Mod.EventHandler
     public void Init(FMLInitializationEvent event) {
-        proxy.init(event);
+        proxy.init(event);// SRPE/DSD recipes didn't load bc in runtime the recipes loaded before the addons items so kaboom
+        if (Loader.isModLoaded("farmersdelight") && SRPMeshiConfig.fdlModule) {
+            ModuleFDL.registerRuntimeRecipes();
+        }
     }
 
     @Mod.EventHandler
@@ -62,7 +65,7 @@ public class Core {
         proxy.postInit(event);
     }
 
-
+    //dead code???
     public static ResourceLocation getResource(final String name)
     {
         return new ResourceLocation(Core.MOD_ID, name);
@@ -99,11 +102,10 @@ public class Core {
 
         if (Loader.isModLoaded("farmersdelight") && SRPMeshiConfig.fdlModule) {
             logger.info("We will now attempt to support Farmer's Delight Legacy.");
-            ModuleFDL.registerRuntimeRecipes();
             event.getRegistry().registerAll(ModuleFDL.ITEMS.toArray(new Item[0]));
         }
     }
 
     @Mod.Instance(MOD_ID)
-    public static Core instance;
+    public static Core instance;// ??????????
 }
