@@ -1,0 +1,44 @@
+item.roasted_buglin.name=Buglin Asado
+item.raw_buglin.name=Buglin Crudo
+item.roasted_fangs.name=Costillas Colmilludas Asadas
+item.raw_fangs.name=Costillas Colmilludas Crudas
+item.fried_fishlin.name=Pecezuelo Frito
+item.rupter_ramen.name=Ramen de Ruptor
+item.rupter_gland.name=Glándula de Ruptor
+item.eyebush_stick.name=Ojo en un Palo
+item.beckon_stick.name=Brocheta de Beckon
+item.raw_scallops.name=Ostiones de Longarms Crudos
+item.cooked_scallops.name=Ostiones de Longarms Cocidos
+item.summoner_jelly.name=Gelatina de Summoner
+item.glazed_fangs.name=Costillas Colmilludas Glaseadas
+item.raw_ground_tendons.name=Tendones de Ancla Crudos
+item.cooked_ground_tendons.name=Tendones de Ancla Cocinados
+item.membread.name=Pan de Membrana
+item.tendon_sandwich.name=Sandwich de Tendones
+item.tendon_sandwich_b.name=Sandwich de Tendones
+item.sum_jelly_sandwich.name=Sandwich de Gelatina del Summoner
+item.sum_jelly_sandwich_b.name=Sandwich de Gelatina del Summoner
+item.core_kebab.name=Brocheta de Núcleos
+item.friedbeckonskins.name=Beckon Chicharrón
+item.rotdog.name=Completo Podrido
+item.vilebeefr.name=FileteVil Crudo
+item.vilebeefu.name=FileteVil SemiCrudo
+item.vilebeefc.name=FileteVil
+item.devourercala.name=Calamar de Devourer
+item.devourercala_cooked.name=Calamar de Devourer Cocinado
+item.devourersushi.name=Sushi de Devourer
+item.beckon_tofu.name=Tofu de Beckon
+item.cooked_hijacked_growth.name=Hierbas Raptadas a la Parrilla
+
+item.biomass_reagent.name=Biomasa
+# FDL exclusive
+item.assimilated_pumpkin_slice.name=Rodaja de Calabaza Asimilada
+item.beckon_stew.name=Guiso de Beckon
+item.buglin_stew.name=Guiso de Buglin
+item.rupter_ragout.name=Ragú de Rupter
+item.assimilated_pumpkin_stew.name=Estofado de Calabaza Asimilada
+item.grilled_hijacked_growth.name=Partes Raptadas a la Parrilla
+
+# Not yet implemented
+item.beckon_tofu_cooked.name=Tofu de Beckon Cocinado
+
