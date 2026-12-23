@@ -1,6 +1,8 @@
 # Scape and Meshi
 Dungeon Meshi, but for SRP. Sorry, Loneguy, we're making meals out of the parasites, it's canon and you cannot stop us.
 
+NOTE: LEGACY BRANCH
+
 Made by official SRP developers & artists.
 
 > There's so many cursed foodstuff possibilities with SRP... It only makes sense that there's a separate mod that updates rapidly compared to the main mod.
@@ -105,65 +107,15 @@ Notice for mod compatibility testing: Due to the nature of some mods, they canno
 
 # Changelog:
 
-## 2.3.1 
-- Updated zh_cn.lang (PLuMa nocTis)
-
-## 2.3 - Thank you for 100K downloads!
-At Bilebirda's request...
-- "Grilled Hijacked Growth" → "Broiled Hijacked Parts"
-- Broiled Hijacked Parts moved from main module to FDL module
-- Grilled Hijacked Growth moved from FDL module to main module
-
-FDL module:
-- Added hunting drop rewards for:
-  - Dispatchers
-  - Beckons
-  - Dispatcher Tendrils
-  - Biomass (From any source, including Beckons and Summoners)
-- Buffed Assimilated Squid hunting drop rates
-- Buffed Primitive Devourer hunting drop rates
-- Added Biomass from Biomass... What?
-  - Not edible by itself.
-  - Biomass can be used in an alternative recipe for Summoner Jelly, in place of slimeballs.
-  - It can be cut for 1 slimeball at a cutting board
-  - Can also be obtained by cutting the Biomass Block itself for 4 Biomass
-  - Chance to obtain from cutting Beckon/Dispatcher loot
-- Bulk-cooking for Summoner Jelly
-
-Backend: 
-- Now compiled against S&R:P 1.10.7
-- Now compiled against FDL 1.1.3-fix1
-
-## 2.2
-Bilebirda _cooks_ with these textures!
-
-- Updated Beckon Tofu texture
-- New items:
-  - Assimilated Pumpkin Slice (FDL-exclusive)
-  - Assimilated Pumpkin Stew (FDL-exclusive)
-  - Beckon Stew (FDL-exclusive)
-  - Buglin Stew (FDL-exclusive)
-  - Broiled Hijacked Growth (FDL-exclusive)
-  - Grilled Hijacked Growth
-  - Fried Fishlin
-  - Rupter Gland
-- FDL module now has recipes for base-Meshi items:
-  - Rupter Ramen
-  - Rotdog
-  - Ground Tendons
-  - Summoner Jelly
-  - Beckon Tofu
-- FDL module now uses Beckon Tofu as an alternative to Vilebeef in recipes
-  - These recipes also grant additional EXP to the chef
-  - Good once assimilateds and ferals become rarer
-
-## 2.1
-- Added ru_ru_lang (MrKoteo)
-- Buffed Membrane Bread and Devourer Sushi
-- Fixed Devourer Calamari and Vilebeef not being wolf foods (idk why you'd give them anything from SRP:M in the first place but thats just me)
-
-## 2.0
-- Added Farmer's Delight integration (Hunting w/ knife only for now)
+## 1.9.0
+- Downport some content of 2.x to legacy 1.x
+  - Excluded:
+    - Cooked Hijacked Growth
+    - Fried Fishlin
+    - Grilled Hijacked Growth
+- SRP Extras support
+- SRP Deep Sea Danger support
+- Added Spanish locales (b-919)
 
 ## 1.8
 
