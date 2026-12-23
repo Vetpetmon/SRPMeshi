@@ -105,6 +105,10 @@ Notice for mod compatibility testing: Due to the nature of some mods, they canno
 
 # Changelog:
 
+
+## 2.3.2
+- Added Spanish locales (b-919)
+
 ## 2.3.1 
 - Updated zh_cn.lang (PLuMa nocTis)
 
